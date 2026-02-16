@@ -1,4 +1,4 @@
-from my_addres import Address
+from address import Address
 
 
 class Mailing:

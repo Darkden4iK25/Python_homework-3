@@ -1,4 +1,4 @@
-from my_addres import Address
+from address import Address
 from mailing import Mailing
 
 to_addr = Address("123456", "Москва", "Ленина", "10", "5")
